@@ -1,0 +1,36 @@
+<style>
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --accent: #38bdf8;
+    --text: #f1f5f9;
+    --success: #22c55e;
+  }
+  body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); padding: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+  .card { background: var(--card); border: 1px solid #334155; padding: 15px; border-radius: 12px; transition: transform 0.2s; }
+  .card:hover { transform: translateY(-5px); border-color: var(--accent); }
+  h2 { color: var(--accent); font-size: 1.1rem; border-bottom: 1px solid #334155; padding-bottom: 8px; }
+  ul { list-style: none; padding: 0; }
+  li { margin: 5px 0; font-size: 0.9rem; display: flex; align-items: center; }
+  li::before { content: "•"; color: var(--success); font-weight: bold; margin-right: 8px; }
+</style>
+
+<div class="grid">
+  <div class="card">
+    <h2>Biopsias</h2>
+    <ul><li>Yedid</li><li>Paty</li><li>Estrella</li><li>Tere</li></ul>
+  </div>
+  <div class="card">
+    <h2>Angiotomografías</h2>
+    <ul><li>Patricia</li><li>Janeth</li></ul>
+  </div>
+  <div class="card">
+    <h2>Espec. Pulmonar</h2>
+    <ul><li>Estrella</li><li>Areli</li></ul>
+  </div>
+  <div class="card">
+    <h2>Fisiología</h2>
+    <ul><li>Janeth (Electro/Audio)</li><li>Paty (Electro/Audio)</li><li>Tania (Electro/Espiro)</li></ul>
+  </div>
+</div>
